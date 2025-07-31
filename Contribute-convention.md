@@ -1,0 +1,19 @@
+# Contribute convention
+To make the project more standardized and ensure commit message traceability, we have implemented normalization constraints for issue submissions and commit messages. Commit messages must be associated with an issue ID.
+
+## commit message
+
+type: commit message ($issueid)
+
+Where type can be:
+- `feat`:     New feature
+- `fix`:     Bug fix
+- `docs`:     Documentation updates
+- `style`:    Code style changes (no logic changes)
+- `refactor`: Code refactoring
+- `perf`:    Performance optimization
+- `test`:   Test related
+- `chore`:  Build process or auxiliary tool changes
+- `ci`:   CI/CD related
+- `build`:  Build system or external dependency changes
+- `revert`:  Revert commit
