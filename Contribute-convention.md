@@ -3,7 +3,7 @@ To make the project more standardized and ensure commit message traceability, we
 
 ## commit message
 
-type: commit message ($issueid)
+    type: commit message ($issueid)
 
 Where type can be:
 - `feat`:     New feature
