@@ -17,3 +17,5 @@ Where type can be:
 - `ci`:   CI/CD related
 - `build`:  Build system or external dependency changes
 - `revert`:  Revert commit
+
+More commit specification and how to debug the commit message format reference: https://github.com/CurvineIO/curvine/blob/main/COMMIT_CONVENTION.md
