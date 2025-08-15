@@ -18,4 +18,9 @@ Where type can be:
 - `build`:  Build system or external dependency changes
 - `revert`:  Revert commit
 
+
+## Pull Request Title
+It is also recommended that you adhere to the conventions for the PR title and commit message, as this will help us track changes more easily. You can directly modify current pull request title through the Pull Request WebPage Edit button without needing to create a new one.
+
+
 More commit specification and how to debug the commit message format reference: https://github.com/CurvineIO/curvine/blob/main/COMMIT_CONVENTION.md
