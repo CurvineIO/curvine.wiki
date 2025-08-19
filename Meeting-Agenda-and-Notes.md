@@ -4,9 +4,12 @@ Topic:
 2、LTP test process
 3、S3 interface process
 
-Speaker:\n
+Speaker:
+
 @bigbigxu
+
 @lzjqsdd
+
 @xingnailu
 
 Attendees:
