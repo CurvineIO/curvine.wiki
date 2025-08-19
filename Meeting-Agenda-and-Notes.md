@@ -1,5 +1,5 @@
 # 2025/8/20
-### Topics:## 
+### Topics:
 
 1、Spark hot-table process
 
@@ -7,7 +7,7 @@
 
 3、S3 interface process
 
-###  Speaker:## 
+###  Speaker:
 
 @szbr
 
