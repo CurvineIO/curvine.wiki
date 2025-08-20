@@ -12,4 +12,3 @@ Time: 16:00 Wednesday，bi-weekly
 
 Time zone: Beijing, Shanghai
 
-
